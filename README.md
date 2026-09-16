@@ -111,7 +111,6 @@ Extending EEG confidence decoding from simple perceptual tasks to complex career
 
 ---
 
-Replace kar poora Production Work section:
 ## <img src="https://img.shields.io/badge/Production%20Work-06B6D4?style=for-the-badge&logoColor=white"/>
 
 | Project | Role | Scope |
