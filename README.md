@@ -104,6 +104,12 @@ Replacing hand-crafted heuristics with LLM-driven algorithm design for TSP, VRP 
 
 > *Manuscript in preparation*
 
+### 03. Similarity Search on High-Dimensional Vectors
+Quantization-based approximate nearest neighbor algorithms with formal accuracy guarantees, addressing the lack of theoretical error bounds in HNSW and IVF-PQ for latency-sensitive RAG pipelines.
+
+### 04. Decoding Career Decision Confidence from EEG
+Extending EEG confidence decoding to complex career decisions with a hybrid CNN-LSTM and temporal attention over CWT/HHT-processed signals, with saliency-map interpretability.
+
 ### Manuscripts & Preprints
 - *Multi-Sensor Spatio-Temporal Embeddings for Indian Earth Observation:* in preparation (ICML ML4RS, IEEE MIGARS 2027)
 - *Geospatial Intelligence and Infrastructure Surveys (ROOP REKHA and NER SARTHI):* two co-authored survey manuscripts under peer review, IIPS CoMET 2027
@@ -168,7 +174,7 @@ Replacing hand-crafted heuristics with LLM-driven algorithm design for TSP, VRP 
 
 <div align="center">
 
-<sub>B.Tech · AI & Machine Learning · Indore Institute of Science & Technology · Graduating 2027 · CGPA 8.09/10 (Latest SGPA 8.58)</sub>
+<sub>B.Tech&nbsp;&middot;&nbsp;AI&nbsp;&amp;&nbsp;Machine&nbsp;Learning&nbsp;&middot;&nbsp;Graduating&nbsp;2027<br>Indore&nbsp;Institute&nbsp;of&nbsp;Science&nbsp;&amp;&nbsp;Technology<br>CGPA&nbsp;8.09/10&nbsp;(Latest&nbsp;SGPA&nbsp;8.58)</sub>
 
 </div>
 
