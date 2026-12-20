@@ -2,14 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0F172A&height=120&text=Manasvi%20Gangrade&fontSize=52&fontColor=0EA5E9&animation=fadeIn&fontAlignY=55"/>
 <br>
-<img src="https://img.shields.io/badge/Research%20Intern-NRSC%2C%20ISRO-0EA5E9?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Former%20Research%20Intern-NRSC%2C%20ISRO-0EA5E9?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/Geospatial%20AI-7C3AED?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/Computer%20Vision-16A34A?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/Agentic%20RAG-E11D48?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/Open%20to%20Research%20Collabs-F59E0B?style=flat-square&logoColor=black"/>
 <img src="https://img.shields.io/badge/Graduating%202027-1E293B?style=flat-square&logoColor=white"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=0EA5E9&center=true&vCenter=true&multiline=false&width=800&lines=Research+Intern+%40+NRSC%2C+ISRO+%7C+Foundation+Models+for+Satellite+Data;Production+AI+deployed+for+Indore+Smart+City+%26+IMC;Geospatial+AI+%7C+Computer+Vision+%7C+Agentic+RAG+%7C+ANN+Search;SUVIDHA+2026+Winner+%7C+IIT+Bombay+Winner+%7C+SIH+Grand+Finalist"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=0EA5E9&center=true&vCenter=true&multiline=false&width=800&lines=Former+Research+Intern+%40+NRSC%2C+ISRO+%7C+Multi-Sensor+Embeddings+for+Indian+Earth+Observation;Production+AI+deployed+for+Indore+Smart+City+%26+IMC;Geospatial+AI+%7C+Computer+Vision+%7C+Agentic+RAG+%7C+ANN+Search;SUVIDHA+2026+Winner+%7C+IIT+Bombay+Winner+%7C+SIH+Grand+Finalist"/>
 
 [![Email](https://img.shields.io/badge/gangrademanasvi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gangrademanasvi@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/manasvi-gangrade-9941952bb)
@@ -22,9 +22,9 @@
 
 ---
 
-I'm a final-year AI/ML undergrad at IIST Indore and a **Research Intern at NRSC, ISRO**, working on foundation embedding models for Indian remote sensing data. I build systems where research meets deployment: geospatial AI, computer vision, agentic RAG and approximate nearest neighbor search. My work has been deployed for Indore Smart City and Indore Municipal Corporation, and demonstrated live at Bharat Mandapam, New Delhi.
+I'm a final-year AI/ML undergrad at IIST Indore and a former **Research Intern at NRSC, ISRO**, where I worked on multi-sensor self-supervised embeddings for Indian Earth Observation. I focus on self-supervised learning, geospatial AI and LLM-driven optimization, and build systems where research meets deployment. My work has been deployed for Indore Smart City and Indore Municipal Corporation, and presented nationally at Bharat Mandapam, New Delhi.
 
-**Currently working on:** self-supervised embeddings for optical + SAR satellite data, automating heuristic design with LLMs (TSP/VRP/JSSP), and quantization-based ANN search with theoretical guarantees.
+**Currently working on:** a manuscript on multi-sensor spatio-temporal embeddings (targeting ICML ML4RS and IEEE MIGARS 2027), evaluating open-weight LLMs for automated heuristic design, and quantization-based ANN search with theoretical guarantees.
 
 ---
 
@@ -85,7 +85,7 @@ Full-stack ML platform for gaming vs. gambling addiction classification with rea
 
 | Project | Organization | Scope |
 |---|---|---|
-| **Foundation Embedding Model for Indian Remote Sensing** | NRSC, ISRO (Research Intern, Oct 2026 - Present) | Self-supervised embeddings for Resourcesat and EOS-04 SAR data |
+| **Multi-Sensor Spatio-Temporal Embeddings for Indian EO** | NRSC, ISRO (Research Intern, Oct - Nov 2026) | PyTorch pipeline over 217 scenes (~6.07M pixels) from Resourcesat-2/2A, EOS-04 SAR and IMD weather data; 0.858 F1 on jute mapping |
 | **RAG-based Urban Intelligence System** | Indore Smart City Development (Jan - Mar 2026) | Production RAG over 200+ civic datasets for municipal staff and 3M+ citizens |
 | **Garun: Illegal Construction Detection** | Indore Municipal Corporation (Jul 2025 - Jan 2026) | YOLO + GIS pipeline on drone feeds for real-time violation flagging |
 | **Dynamic Mail Transmission System** | Ministry of Telecom (Dept. of Posts), SIH 2024 | RL-inspired multimodal routing optimizer for India Post's logistics network (Grand Finalist) |
@@ -94,11 +94,13 @@ Full-stack ML platform for gaming vs. gambling addiction classification with rea
 
 ## <img src="https://img.shields.io/badge/Research-E11D48?style=for-the-badge&logoColor=white"/>
 
-### 01. Foundation Embeddings for Indian Remote Sensing (NRSC, ISRO)
-Adapting the TESSERA approach to Resourcesat AWiFS, LISS-III and EOS-04 SAR data using redundancy-reduction and denoising autoencoder objectives for compact per-pixel representations.
+### 01. Multi-Sensor Spatio-Temporal Embeddings for Indian Earth Observation (NRSC, ISRO)
+Adapted the TESSERA embedding approach to Indian satellite and weather data. Built a PyTorch pipeline over 217 scenes (~6.07M pixels) across Resourcesat-2/2A, EOS-04 SAR and IMD weather data, and trained Barlow Twins and two autoencoders to produce 128-band embeddings. Barlow Twins embeddings reached **0.858 F1** on jute mapping (raw features: 0.806), and a Denoising Autoencoder reached **0.816 R²** on observation reconstruction (baseline: 0.240). Also contributed to an IEEE manuscript on U-Net-based solar mapping.
+
+> *Manuscript in preparation, targeting ICML ML4RS and IEEE MIGARS 2027*
 
 ### 02. Automating Heuristic Design with LLMs
-Replacing hand-crafted heuristics with LLM-driven algorithm design for TSP, VRP and JSSP, using diversity-aware multi-stage prompting with evolutionary mutation/crossover and a performance-driven feedback loop.
+Replacing hand-crafted heuristics with LLM-driven algorithm design for TSP, VRP and JSSP, using diversity-aware multi-stage prompting with evolutionary mutation/crossover and a performance-driven feedback loop. Evaluating 4 open-weight LLMs (8B to 120B) across 50 TSP-50 instances against classical baselines; the top LLM-generated heuristics rediscover multi-restart 2-opt strategies.
 
 > *Manuscript in preparation*
 
@@ -107,6 +109,13 @@ Quantization-based approximate nearest neighbor algorithms with formal accuracy 
 
 ### 04. Decoding Career Decision Confidence from EEG
 Extending EEG confidence decoding to complex career decisions with a hybrid CNN-LSTM and temporal attention over CWT/HHT-processed signals, with saliency-map interpretability.
+
+### Manuscripts & Preprints
+- *Multi-Sensor Spatio-Temporal Embeddings for Indian Earth Observation:* in preparation (ICML ML4RS, IEEE MIGARS 2027)
+- *Geospatial Intelligence and Infrastructure Surveys (ROOP REKHA and NER SARTHI):* two co-authored survey manuscripts under peer review, IIPS CoMET 2027
+- *Automating Heuristic Design with Large Language Models:* in preparation
+- GeoRoute-Net preprint: [DOI 10.13140/RG.2.2.15816.07684](https://doi.org/10.13140/RG.2.2.15816.07684)
+- FALCON preprint: [DOI 10.13140/RG.2.2.13404.96649](https://doi.org/10.13140/RG.2.2.13404.96649) | FALCON physics paper: [DOI 10.13140/RG.2.2.35215.34724](https://doi.org/10.13140/RG.2.2.35215.34724)
 
 ---
 
@@ -137,6 +146,7 @@ Extending EEG confidence decoding to complex career decisions with a hybrid CNN-
 - **ISRO Bhartiya Antariksha Hackathon 2026:** Top 15
 - **Smart India Hackathon 2024:** Grand Finalist, Ministry of Telecommunications
 - **VISIONX, ISRO:** 1st Runner-Up
+- **India Innovates 2026:** National Presenter, Bharat Mandapam, New Delhi
 - **State Topper:** Indian Talent National Science Olympiad
 - Finalist: Parikalp '25 MANIT · Astro Venture '25 · L'Oréal Brandstorm · Mumbai Tech Hackathon 2025
 
@@ -164,7 +174,7 @@ Extending EEG confidence decoding to complex career decisions with a hybrid CNN-
 
 <div align="center">
 
-<sub>B.Tech · AI & Machine Learning · Indore Institute of Science & Technology · Graduating 2027</sub>
+<sub>B.Tech · AI & Machine Learning · Indore Institute of Science & Technology · Graduating 2027 · CGPA 8.09/10 (Latest SGPA 8.58)</sub>
 
 </div>
 
